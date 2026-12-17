@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-agent-harness"
+version = "0.1.0"
+description = "Python harness for autonomous vertical video generation with deterministic gates and no runtime dependencies."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+  { name = "Namiuti" },
+]
+dependencies = []
+
+[project.scripts]
+video-harness = "video_harness.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
