@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.env
+*.sqlite
+*.sqlite3
+*.db
+*.mp4
+*.pdf
+work/
+staging/
