@@ -338,6 +338,9 @@ def scan_paths(targets: list[str]) -> dict[str, Any]:
                     if dirname == "__pycache__":
                         dirnames.remove(dirname)
                         continue
+                    if dirname == ".git":
+                        dirnames.remove(dirname)
+                        continue
                     if dirname in FORBIDDEN_PATH_SEGMENTS:
                         issues.append({
                             "file": str(root_path / dirname),

@@ -101,6 +101,13 @@ class GatesTests(unittest.TestCase):
             clean_report = scan_paths([str(clean_readme)])
             self.assertTrue(clean_report["passed"], clean_report)
 
+            git_metadata = root / ".git"
+            git_metadata.mkdir()
+            (git_metadata / "config").write_text("repository metadata", encoding="utf-8")
+            root_report = scan_paths([str(root)])
+            self.assertTrue(root_report["passed"], root_report)
+            self.assertEqual(root_report["files_scanned"], 1)
+
             # Build synthetic secrets and PII dynamically so source files contain zero raw literals.
             fake_cpf = ".".join(["123", "456", "789"]) + "-00"
             fake_email = "".join(["maria", ".", "teste", "@", "mail-provider", ".org"])
