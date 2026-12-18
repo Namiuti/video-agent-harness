@@ -22,7 +22,8 @@ The master uses a local 3D cutaway because the browser video composer did not ex
 
 ## Sources
 
-- FHWA, [Distress Identification Manual for the Long-Term Pavement Performance Program, chapter 1](https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/13092/001.cfm) and [chapter 4](https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/13092/004.cfm).
+- FHWA, [Distress Identification Manual for the Long-Term Pavement Performance Program, chapter 1](https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/13092/001.cfm) and [glossary](https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/13092/004.cfm).
 - FHWA, [Geotechnical Aspects of Pavements, chapter 7](https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/07a.cfm).
 - Iowa State University, [Local Roads Maintenance Workers’ Manual, chapter 3](https://www.intrans.iastate.edu/wp-content/uploads/2018/12/local_rds_maint_work_manual.pdf).
 - Scott Buckley, [“Discovery” license and download page](https://www.scottbuckley.com.au/library/discovery/).
+
